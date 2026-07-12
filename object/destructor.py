@@ -12,9 +12,9 @@ class Counter:
 
 a = Counter()
 b = Counter()
+# Counter()
 Counter()
-#Counter()
-#a = None
+a = None
 c = Counter()
 del b
 print(Counter.how_many())
