@@ -9,6 +9,9 @@ class Counter:
     @classmethod
     def how_many(cls):
         return cls.count
+    @staticmethod
+    def get_count():
+        return Counter.count
 
 a = Counter()
 b = Counter()
@@ -17,4 +20,5 @@ Counter()
 a = None
 c = Counter()
 del b
-print(Counter.how_many())
+print(f'how_many: {Counter.how_many()}')
+print(f'get_count: {Counter.get_count()}')
